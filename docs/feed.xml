@@ -8,6 +8,30 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Perú, «cada vez mejor»</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/peru-cada-vez-mejor/</description>
+      <link>https://rebelion.org/peru-cada-vez-mejor/</link>
+      <guid isPermaLink="false">775b150fb8f74d27</guid>
+      <pubDate>Tue, 01 Dec 2026 02:48:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/775b150fb8f74d27.mp3" length="3067488" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>León XIV y el milagro de la indigencia política</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/leon-xiv-y-el-milagro-de-la-indigencia-politica/</description>
+      <link>https://rebelion.org/leon-xiv-y-el-milagro-de-la-indigencia-politica/</link>
+      <guid isPermaLink="false">71e00805f8acc705</guid>
+      <pubDate>Tue, 01 Dec 2026 02:46:34 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/71e00805f8acc705.mp3" length="7016688" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Haití: el espejo donde el imperio ensaya</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/haiti-el-espejo-donde-el-imperio-ensaya/</description>
+      <link>https://rebelion.org/haiti-el-espejo-donde-el-imperio-ensaya/</link>
+      <guid isPermaLink="false">20603099b91687bb</guid>
+      <pubDate>Tue, 01 Dec 2026 02:43:32 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/20603099b91687bb.mp3" length="6018048" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Refundar la izquierda desde la sostenibilidad de la vida</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/refundar-la-izquierda-desde-la-sostenibilidad-de-la-vida/</description>
       <link>https://rebelion.org/refundar-la-izquierda-desde-la-sostenibilidad-de-la-vida/</link>
@@ -142,30 +166,6 @@
       <guid isPermaLink="false">3cb0567a3ec13a76</guid>
       <pubDate>Sat, 21 Nov 2026 19:32:06 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/3cb0567a3ec13a76.mp3" length="7026192" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Mariátegui hoy</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/mariategui-hoy/</description>
-      <link>https://rebelion.org/mariategui-hoy/</link>
-      <guid isPermaLink="false">be103c5062be9cfd</guid>
-      <pubDate>Fri, 20 Nov 2026 20:35:18 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/be103c5062be9cfd.mp3" length="3166704" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Masacre y sometimiento como soportes del saqueo</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/masacre-y-sometimiento-como-soportes-del-saqueo/</description>
-      <link>https://rebelion.org/masacre-y-sometimiento-como-soportes-del-saqueo/</link>
-      <guid isPermaLink="false">7430b24d8f549033</guid>
-      <pubDate>Fri, 20 Nov 2026 20:34:50 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/7430b24d8f549033.mp3" length="2862720" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Congreso Nacional mirará «con lupa» autonomía plena de Bantral</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/congreso-nacional-mirara-con-lupa-autonomia-plenade-bantral/</description>
-      <link>https://rebelion.org/congreso-nacional-mirara-con-lupa-autonomia-plenade-bantral/</link>
-      <guid isPermaLink="false">8bfe946d2391d11e</guid>
-      <pubDate>Fri, 20 Nov 2026 20:34:09 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/8bfe946d2391d11e.mp3" length="4561200" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
