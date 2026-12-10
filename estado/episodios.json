@@ -1,5 +1,14 @@
 [
   {
+    "id": "9fcfe4e578ff24af",
+    "titulo": "Bertolt Brecht en Paraguay",
+    "fuente": "Rebelión · América Latina y Caribe",
+    "enlace": "https://rebelion.org/bertolt-brecht-en-paraguay/",
+    "archivo": "9fcfe4e578ff24af.mp3",
+    "bytes": 2513520,
+    "timestamp": 1796873002
+  },
+  {
     "id": "4e1de448bd265eb2",
     "titulo": "Cuando la narcoligarquía y el sionismo van de la mano",
     "fuente": "Rebelión · América Latina y Caribe",
@@ -169,14 +178,5 @@
     "archivo": "e9079514c647d9ea.mp3",
     "bytes": 2818944,
     "timestamp": 1795643863
-  },
-  {
-    "id": "f97ab2047b3498bf",
-    "titulo": "Sobre el abandono del Estado peruano a la vivienda",
-    "fuente": "Rebelión · América Latina y Caribe",
-    "enlace": "https://rebelion.org/sobre-el-abandono-del-estado-peruano-a-la-vivienda/",
-    "archivo": "f97ab2047b3498bf.mp3",
-    "bytes": 6385680,
-    "timestamp": 1795643832
   }
 ]

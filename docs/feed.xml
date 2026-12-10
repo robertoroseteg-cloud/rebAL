@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Bertolt Brecht en Paraguay</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/bertolt-brecht-en-paraguay/</description>
+      <link>https://rebelion.org/bertolt-brecht-en-paraguay/</link>
+      <guid isPermaLink="false">9fcfe4e578ff24af</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:22 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/9fcfe4e578ff24af.mp3" length="2513520" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Cuando la narcoligarquía y el sionismo van de la mano</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/cuando-la-narcoligarquia-y-el-sionismo-van-de-la-mano/</description>
       <link>https://rebelion.org/cuando-la-narcoligarquia-y-el-sionismo-van-de-la-mano/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">e9079514c647d9ea</guid>
       <pubDate>Wed, 25 Nov 2026 21:57:43 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/e9079514c647d9ea.mp3" length="2818944" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Sobre el abandono del Estado peruano a la vivienda</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/sobre-el-abandono-del-estado-peruano-a-la-vivienda/</description>
-      <link>https://rebelion.org/sobre-el-abandono-del-estado-peruano-a-la-vivienda/</link>
-      <guid isPermaLink="false">f97ab2047b3498bf</guid>
-      <pubDate>Wed, 25 Nov 2026 21:57:12 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/f97ab2047b3498bf.mp3" length="6385680" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
