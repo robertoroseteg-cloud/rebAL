@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Latinoamérica, entre crecimiento o desarrollo con bienestar social</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/latinoamerica-entre-crecimiento-o-desarrollo-con-bienestar-social/</description>
+      <link>https://rebelion.org/latinoamerica-entre-crecimiento-o-desarrollo-con-bienestar-social/</link>
+      <guid isPermaLink="false">fe8d74206e344515</guid>
+      <pubDate>Tue, 15 Dec 2026 10:11:01 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/fe8d74206e344515.mp3" length="3289680" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Los movimientos populares hacen frente común contra la ofensiva de Estados Unidos</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/los-movimientos-populares-hacen-frente-comun-contra-la-ofensiva-de-estados-unidos/</description>
       <link>https://rebelion.org/los-movimientos-populares-hacen-frente-comun-contra-la-ofensiva-de-estados-unidos/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">c038926f45e4d05a</guid>
       <pubDate>Fri, 27 Nov 2026 21:29:47 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/c038926f45e4d05a.mp3" length="4009104" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Pronóstico reservado para el sistema de salud de Puerto Rico bajo la Junta de EE.UU.</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/pronostico-reservado-para-el-sistema-de-salud-de-puerto-rico-bajo-la-junta-de-ee-uu/</description>
-      <link>https://rebelion.org/pronostico-reservado-para-el-sistema-de-salud-de-puerto-rico-bajo-la-junta-de-ee-uu/</link>
-      <guid isPermaLink="false">eece7e8646f5867d</guid>
-      <pubDate>Thu, 26 Nov 2026 21:46:26 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/eece7e8646f5867d.mp3" length="7420032" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
