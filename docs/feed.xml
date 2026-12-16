@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Rusia en América Latina: lo que resiste bajo sanciones</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</description>
+      <link>https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</link>
+      <guid isPermaLink="false">1820f939099c6e5a</guid>
+      <pubDate>Wed, 16 Dec 2026 21:20:47 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/1820f939099c6e5a.mp3" length="15737184" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Latinoamérica, entre crecimiento o desarrollo con bienestar social</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/latinoamerica-entre-crecimiento-o-desarrollo-con-bienestar-social/</description>
       <link>https://rebelion.org/latinoamerica-entre-crecimiento-o-desarrollo-con-bienestar-social/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">0954ec3eafbfc58e</guid>
       <pubDate>Fri, 27 Nov 2026 21:30:39 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/0954ec3eafbfc58e.mp3" length="3391920" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La masacre silenciosa de las personas LGBTQIA+</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/la-masacre-silenciosa-de-las-personas-lgbtqia/</description>
-      <link>https://rebelion.org/la-masacre-silenciosa-de-las-personas-lgbtqia/</link>
-      <guid isPermaLink="false">c038926f45e4d05a</guid>
-      <pubDate>Fri, 27 Nov 2026 21:29:47 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/c038926f45e4d05a.mp3" length="4009104" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
