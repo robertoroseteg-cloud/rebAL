@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>UNAH en alerta permanente</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/unah-en-alerta-permanente/</description>
+      <link>https://rebelion.org/unah-en-alerta-permanente/</link>
+      <guid isPermaLink="false">f4ff70969a58721d</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:44 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/f4ff70969a58721d.mp3" length="4150224" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Rusia en América Latina: lo que resiste bajo sanciones</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</description>
       <link>https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">cdc2f3c4f275af21</guid>
       <pubDate>Sat, 28 Nov 2026 20:23:15 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/cdc2f3c4f275af21.mp3" length="4891824" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La prensa tarifada y su alianza con Taiwán contra China</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/la-prensa-tarifada-y-su-alianza-con-taiwan-contra-china/</description>
-      <link>https://rebelion.org/la-prensa-tarifada-y-su-alianza-con-taiwan-contra-china/</link>
-      <guid isPermaLink="false">0954ec3eafbfc58e</guid>
-      <pubDate>Fri, 27 Nov 2026 21:30:39 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/0954ec3eafbfc58e.mp3" length="3391920" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
