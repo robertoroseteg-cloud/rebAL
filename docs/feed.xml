@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El laboratorio latinoamericano</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/el-laboratorio-latinoamericano/</description>
+      <link>https://rebelion.org/el-laboratorio-latinoamericano/</link>
+      <guid isPermaLink="false">dcac6323c8f5173b</guid>
+      <pubDate>Mon, 21 Dec 2026 21:12:49 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/dcac6323c8f5173b.mp3" length="5205888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La crisis política y la inseguridad ciudadana</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/la-crisis-politica-y-la-inseguridad-ciudadana/</description>
       <link>https://rebelion.org/la-crisis-politica-y-la-inseguridad-ciudadana/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">0aea6e1525e606a2</guid>
       <pubDate>Wed, 02 Dec 2026 11:04:22 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/0aea6e1525e606a2.mp3" length="3115728" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El giro proisraelí pasa por el «caso Albanese»</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/el-giro-proisraeli-pasa-por-el-caso-albanese/</description>
-      <link>https://rebelion.org/el-giro-proisraeli-pasa-por-el-caso-albanese/</link>
-      <guid isPermaLink="false">dd61622d2edee207</guid>
-      <pubDate>Wed, 02 Dec 2026 11:03:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/dd61622d2edee207.mp3" length="3460032" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
