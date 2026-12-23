@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El G20 y las perspectivas para América Latina</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/el-g20-y-las-perspectivas-para-america-latina/</description>
+      <link>https://rebelion.org/el-g20-y-las-perspectivas-para-america-latina/</link>
+      <guid isPermaLink="false">d56d9143ba47bde5</guid>
+      <pubDate>Wed, 23 Dec 2026 19:10:42 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/d56d9143ba47bde5.mp3" length="3220992" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El laboratorio latinoamericano</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/el-laboratorio-latinoamericano/</description>
       <link>https://rebelion.org/el-laboratorio-latinoamericano/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">091252c88fa66fb0</guid>
       <pubDate>Wed, 02 Dec 2026 11:05:40 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/091252c88fa66fb0.mp3" length="2920608" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Nómada, el agente Carlos Campos de la DIRCOTE</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/nomada-el-agente-carlos-campos-de-la-dircote/</description>
-      <link>https://rebelion.org/nomada-el-agente-carlos-campos-de-la-dircote/</link>
-      <guid isPermaLink="false">0aea6e1525e606a2</guid>
-      <pubDate>Wed, 02 Dec 2026 11:04:22 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/0aea6e1525e606a2.mp3" length="3115728" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
