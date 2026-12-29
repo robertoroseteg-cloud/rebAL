@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>DIRCOTE y la fabricación de enemigos políticos</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/dircote-y-la-fabricacion-de-enemigos-politicos/</description>
+      <link>https://rebelion.org/dircote-y-la-fabricacion-de-enemigos-politicos/</link>
+      <guid isPermaLink="false">b2d1e7f003ad2f76</guid>
+      <pubDate>Tue, 29 Dec 2026 20:15:54 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/b2d1e7f003ad2f76.mp3" length="3487680" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crece la economía, se seca la milpa</title>
+      <description>Rebelión · América Latina y Caribe — https://rebelion.org/crece-la-economia-se-seca-la-milpa/</description>
+      <link>https://rebelion.org/crece-la-economia-se-seca-la-milpa/</link>
+      <guid isPermaLink="false">2d49a5b9bc08e101</guid>
+      <pubDate>Tue, 29 Dec 2026 20:13:11 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/2d49a5b9bc08e101.mp3" length="4750416" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Manifiesto Bolivariano por Nuestra América</title>
       <description>Rebelión · América Latina y Caribe — https://rebelion.org/manifiesto-bolivariano-por-nuestra-america/</description>
       <link>https://rebelion.org/manifiesto-bolivariano-por-nuestra-america/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">7e2312cff002e4f1</guid>
       <pubDate>Sat, 12 Dec 2026 06:01:10 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/7e2312cff002e4f1.mp3" length="4346064" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Bertolt Brecht en Paraguay</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/bertolt-brecht-en-paraguay/</description>
-      <link>https://rebelion.org/bertolt-brecht-en-paraguay/</link>
-      <guid isPermaLink="false">9fcfe4e578ff24af</guid>
-      <pubDate>Thu, 10 Dec 2026 03:23:22 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/9fcfe4e578ff24af.mp3" length="2513520" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuando la narcoligarquía y el sionismo van de la mano</title>
-      <description>Rebelión · América Latina y Caribe — https://rebelion.org/cuando-la-narcoligarquia-y-el-sionismo-van-de-la-mano/</description>
-      <link>https://rebelion.org/cuando-la-narcoligarquia-y-el-sionismo-van-de-la-mano/</link>
-      <guid isPermaLink="false">4e1de448bd265eb2</guid>
-      <pubDate>Tue, 08 Dec 2026 23:44:06 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebAL/episodios/4e1de448bd265eb2.mp3" length="10754352" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
